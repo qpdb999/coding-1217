@@ -1,0 +1,245 @@
+
+/*
+CSS 글자와 텍스트 꾸미기
+
+오늘 배운 내용
+
+이번에는 CSS를 사용하여 글자와 텍스트를 꾸미는 방법을 배웠다.
+
+CSS에서는 글자의 크기와 색상, 굵기, 정렬 등을
+원하는 형태로 변경할 수 있다.
+
+이러한 속성을 활용하면 웹페이지의 제목과 본문을
+구분하고 내용을 더 읽기 쉽게 만들 수 있다.
+
+
+정의
+
+CSS 텍스트 속성은 HTML 요소에 작성된 글자의
+모양과 배치를 변경하는 데 사용한다.
+
+대표적인 텍스트 속성은 다음과 같다.
+
+color : 글자 색상
+font-size : 글자 크기
+font-weight : 글자 굵기
+font-family : 글꼴 종류
+text-align : 글자 정렬
+text-decoration : 글자 장식
+line-height : 줄 간격
+letter-spacing : 글자 사이 간격
+
+
+사용 방법
+
+1. 글자 색상
+
+p {
+  color: blue;
+}
+
+글자의 색상을 파란색으로 변경한다.
+
+
+2. 글자 크기
+
+h1 {
+  font-size: 32px;
+}
+
+글자의 크기를 32px로 설정한다.
+
+
+3. 글자 굵기
+
+p {
+  font-weight: bold;
+}
+
+글자를 굵게 표시한다.
+
+숫자로도 설정할 수 있다.
+400은 일반적인 굵기이고 700은 굵은 글자에 해당한다.
+
+
+4. 글꼴 종류
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+웹페이지에서 사용할 글꼴을 지정한다.
+
+
+5. 글자 정렬
+
+h1 {
+  text-align: center;
+}
+
+글자를 가운데 정렬한다.
+
+left는 왼쪽, right는 오른쪽 정렬에 사용한다.
+
+
+6. 글자 장식
+
+a {
+  text-decoration: none;
+}
+
+글자에 적용된 밑줄 등의 장식을 제거한다.
+
+
+7. 줄 간격
+
+p {
+  line-height: 1.6;
+}
+
+문장의 줄 간격을 설정한다.
+
+
+8. 글자 사이 간격
+
+h2 {
+  letter-spacing: 2px;
+}
+
+글자 사이의 간격을 설정한다.
+
+
+코드 분석
+
+파일 구성
+
+index.html
+style.css
+
+
+index.html
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS 텍스트 연습</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>CSS 텍스트 학습</h1>
+
+  <h2 class="title">글자 꾸미기</h2>
+
+  <p class="description">
+    CSS를 사용하면 글자의 크기와 색상을
+    자유롭게 변경할 수 있다.
+  </p>
+
+  <p class="important">
+    텍스트 디자인은 웹페이지의 가독성을 높여준다.
+  </p>
+
+  <a href="#">학습 자료 확인하기</a>
+
+</body>
+</html>
+
+
+style.css
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: blue;
+  font-size: 32px;
+  text-align: center;
+}
+
+.title {
+  color: green;
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.6;
+  color: gray;
+}
+
+.important {
+  font-weight: bold;
+  color: red;
+}
+
+a {
+  text-decoration: none;
+  font-size: 16px;
+}
+
+
+코드 설명
+
+font-family는 글꼴 종류를 설정한다.
+
+color는 글자의 색상을 변경한다.
+
+font-size는 글자의 크기를 지정한다.
+
+font-weight는 글자의 굵기를 설정한다.
+
+text-align은 글자의 정렬 방향을 지정한다.
+
+text-decoration은 밑줄이나 취소선 등의 장식을 설정한다.
+
+line-height는 문장의 줄 간격을 조절한다.
+
+letter-spacing은 글자 사이의 간격을 조절한다.
+
+
+복습하면서 알게 된 점
+
+CSS를 사용하면 HTML의 글자를 다양한 형태로
+꾸밀 수 있다는 것을 알게 되었다.
+
+특히 글자 크기와 굵기, 색상뿐만 아니라
+줄 간격과 글자 사이의 간격도 조절할 수 있다는 점을 배웠다.
+
+텍스트 속성을 적절하게 사용하면 웹페이지의
+가독성과 디자인을 함께 개선할 수 있다고 느꼈다.
+
+
+AI 활용 복습 문제
+
+Q1. 글자의 색상을 변경하는 CSS 속성은 무엇인가?
+
+A1. color를 사용한다.
+
+Q2. 글자의 크기를 변경하는 CSS 속성은 무엇인가?
+
+A2. font-size를 사용한다.
+
+Q3. 글자를 굵게 표시하려면 어떤 속성을 사용하는가?
+
+A3. font-weight를 사용한다.
+
+Q4. 글자를 가운데 정렬하려면 어떻게 작성하는가?
+
+A4. text-align: center; 를 작성한다.
+
+Q5. 줄과 줄 사이의 간격을 조절하는 속성은 무엇인가?
+
+A5. line-height를 사용한다.
+
+
+Description
+
+CSS 텍스트 꾸미기 속성과 사용 방법을 학습했다.
+color, font-size, font-weight, font-family, text-align 등을 직접 적용해 보았다.
+글자의 크기와 색상뿐만 아니라 줄 간격과 글자 사이의 간격을 조절하는 방법도 익혔다.
+*/
